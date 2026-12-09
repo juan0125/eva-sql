@@ -1,0 +1,40 @@
+server,description,alert_total,correct,incorrect,none
+seocho,서초,168,64,79,25
+gumi-a,구미 A,627,42,325,260
+gumi-b,구미 B,1183,19,214,950
+gasan-a,가산 A,42,1,36,5
+gasan-b,가산 B,112,62,27,23
+gasan-c,가산 C,68,43,15,10
+pyeongtaek-a,평택 A,260,48,210,2
+pyeongtaek-b,평택 B,39,2,36,1
+pyeongtaek-c,평택 C,7,0,7,0
+pyeongtaek-d,평택 D,7,2,5,0
+pyeongtaek-e,평택 E,69,16,53,0
+pyeongtaek-f,평택 F,22,1,21,0
+pyeongtaek-g,평택 G,17,4,13,0
+kitech-a,생기원 A,84,17,67,0
+kitech-b,생기원 B,4,0,4,0
+chiller-a,칠러 A,8882,80,168,8634
+chiller-b,칠러 B,10,1,8,1
+changwon1-a,창원1-A,205,9,56,140
+changwon1-b,창원1-B,498,5,40,453
+changwon1-c,창원1-C,292,11,36,245
+changwon1-d,창원1-D,304,1,11,292
+changwon1-e,창원1-E,363,1,68,294
+changwon1-f,창원1-F,124,3,58,63
+changwon1-g,창원1-G,648,4,97,547
+changwon1-h,창원1-H,339,0,8,331
+changwon1-i,창원1-I,17,0,9,8
+changwon1-j,창원1-J,211,2,30,179
+changwon1-k,창원1-K,334,6,46,282
+changwon2-a,창원2-A,1058,36,263,759
+changwon2-b,창원2-B,424,2,112,310
+changwon2-c,창원2-C,681,3,121,557
+changwon2-d,창원2-D,749,7,74,668
+changwon2-e,창원2-E,554,1,46,507
+changwon2-f,창원2-F,255,1,59,195
+changwon2-g,창원2-G,742,4,104,634
+changwon2-h,창원2-H,1112,0,81,1031
+changwon2-i,창원2-I,543,3,36,504
+changwon2-j,창원2-J,156,0,37,119
+changwon2-k,창원2-K,490,7,54,429

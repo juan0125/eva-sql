@@ -1,0 +1,26 @@
+[project]
+name = "eva-sql"
+version = "0.1.0"
+description = "YAML 에 등록한 MySQL 서버들에 .sql 을 실행하고 결과를 모아 보는 툴"
+readme = "README.md"
+authors = [
+    { name = "youngjun.jeon", email = "youngjun.jeon@lge.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pymysql>=1.2.4",
+    "pyyaml>=6.0.4",
+    "sqlparse>=0.6.1",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+eva-sql = "eva_sql.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.8.13,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
